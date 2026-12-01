@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "0.58.0",
+  "version": "0.60.0",
   "extension_id": "kdiklnekjodgnehfmiemihofakghckdk",
-  "built": "2026-11-26T22:01:24Z",
+  "built": "2026-12-01T14:34:40Z",
   "crx": {
     "file": "gamebot-lab.crx",
-    "size": 552520,
-    "sha256": "d309b6dbcaa8ca1e9983f31459431ba43746e498ab9806fa1c52843e05ce11dd",
-    "file_hash_b64": "0wm228qoyh6Zg/MUWUMbpDdG5JirmAb6HFKEPgXOEd0="
+    "size": 597920,
+    "sha256": "8ca1034c5cf31ee5c47d4677356d74cb476a593bbf97af4025fb1e162b4bcf74",
+    "file_hash_b64": "jKEDTFzzHuXEfUZ3NW10y0dqWTu/l69AJfseFitLz3Q="
   },
   "files": {
     "background.js": {
@@ -15,32 +15,32 @@
       "size": 7495
     },
     "buildinfo.js": {
-      "sha256": "96de69911fbd6c1e5d805f0a6997492e0a0aee39a113cc73cf4c5dfd0b777ee5",
+      "sha256": "051bc1d8a6e819665ff399bbe8b7da1ebef24a90e643d32a49520961860d4fd4",
       "size": 1156
     },
     "manifest.json": {
-      "sha256": "aa3d8f134dede8396d6224ff5bfe34324888ea3ca2076d97351cdfe8d36d95a7",
-      "size": 1256
+      "sha256": "518200fc5c4b846fe5f50c23ee33f324e8e3466b2d9fefbf5459789a873f777c",
+      "size": 1288
     },
     "networks.js": {
-      "sha256": "6d74fbbb633cf1c925999c2a5e8ebee1e945a2ffd590412ddbc40902ddfee2aa",
-      "size": 12874
+      "sha256": "ef55d93d7898ca8b1d96e959c5693f6689dd02c338121ec1b63a4523112e10e9",
+      "size": 14085
     },
     "panel.css": {
       "sha256": "c5a5b93c0b43a6f98ae94a549f050a5de78132f375bc3ff8aac44675f4bc9272",
       "size": 68366
     },
     "panel.html": {
-      "sha256": "8da0a761b757f79f1c2c1612618a676f999e99bb831c6cc9e3bb95298448153d",
-      "size": 57180
+      "sha256": "c8d2abf7581e1d775949dbd8a11976aa4620d436d16560d7ee15189b46ad41e6",
+      "size": 59254
     },
     "panel.js": {
-      "sha256": "75c703bf4a94f35a625d92fe9f0b4c01baa0b7f7f2e42a2547d440882f4920c6",
-      "size": 692177
+      "sha256": "a4886abc76cfa368048d658a17d5c39d984964ab608cbcb601f72b07886666df",
+      "size": 783686
     },
     "uiLabels.js": {
-      "sha256": "2fe4e6ae1b95719aaeca00b326ee58172d1dfe3754f3f2282da817ae331b632f",
-      "size": 91308
+      "sha256": "751f86cf9ac57d1e6a690d4c6f5d9f6367d3c0c4cef5f4ccfcd940a73cd903a1",
+      "size": 108048
     },
     "vendor/balloon-page.js": {
       "sha256": "47d3c2538a3f001de7e00c7d33634fc24dafaa110350480469903d5d6c73bdb8",
@@ -71,16 +71,16 @@
       "size": 19855
     },
     "vendor/smithy-page.js": {
-      "sha256": "45f41a70c14ef886ebdb2b2c02bf61f9ff4c01c60fd458506629938675f15c5f",
-      "size": 145688
+      "sha256": "3d5b8b855b25e9ce60cab43b3ac22db2634e1f0075c788eb99d7cad97b6b9c51",
+      "size": 159589
     },
     "vendor/xray-capture.js": {
       "sha256": "6c016d4b3e546f773da42b58f817215ce5eff70087a592b2faf62f4b62852c79",
       "size": 82016
     },
     "vendor/zonk-page.js": {
-      "sha256": "db28de6f6755b37d859114f3357f08bfca5a53c349c9cc2ca14afbd955282ca3",
-      "size": 73717
+      "sha256": "8d6ba4fd721c8a3b68ff2cd77eadf675b733122e0ebbc077a2c245a243a8cf59",
+      "size": 123065
     },
     "vendor/zonk-solver.js": {
       "sha256": "8fe2b785dcd0bacc91400f023799d6d9e0e7ec90aec2450946420a5485a4be58",
