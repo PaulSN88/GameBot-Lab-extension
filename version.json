@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "0.60.0",
+  "version": "0.61.0",
   "extension_id": "kdiklnekjodgnehfmiemihofakghckdk",
-  "built": "2026-12-01T14:34:40Z",
+  "built": "2026-12-08T16:09:58Z",
   "crx": {
     "file": "gamebot-lab.crx",
-    "size": 597920,
-    "sha256": "8ca1034c5cf31ee5c47d4677356d74cb476a593bbf97af4025fb1e162b4bcf74",
-    "file_hash_b64": "jKEDTFzzHuXEfUZ3NW10y0dqWTu/l69AJfseFitLz3Q="
+    "size": 625370,
+    "sha256": "977ee99d8c414536389a56b3954ee7eff29d35616bfef918c1183a730a84be2a",
+    "file_hash_b64": "l37pnYxBRTY4mlazlU7n7/KdNWFr/vkYwRg6cwqEvio="
   },
   "files": {
     "background.js": {
@@ -15,11 +15,11 @@
       "size": 7495
     },
     "buildinfo.js": {
-      "sha256": "051bc1d8a6e819665ff399bbe8b7da1ebef24a90e643d32a49520961860d4fd4",
+      "sha256": "fe5a1c380fcd7a4221e68359830e50b1a23cdafbe2ddfa73894dcdf8d2218bcb",
       "size": 1156
     },
     "manifest.json": {
-      "sha256": "518200fc5c4b846fe5f50c23ee33f324e8e3466b2d9fefbf5459789a873f777c",
+      "sha256": "e1242a68189444fa6ad5aa4c62564809e260767cd63da947217f17a62df391e5",
       "size": 1288
     },
     "networks.js": {
@@ -31,12 +31,12 @@
       "size": 68366
     },
     "panel.html": {
-      "sha256": "c8d2abf7581e1d775949dbd8a11976aa4620d436d16560d7ee15189b46ad41e6",
-      "size": 59254
+      "sha256": "11016303d134aaafc1e68c0286d2beca6e5eda613cb3ce5941237ecff320b095",
+      "size": 60748
     },
     "panel.js": {
-      "sha256": "a4886abc76cfa368048d658a17d5c39d984964ab608cbcb601f72b07886666df",
-      "size": 783686
+      "sha256": "45aa38af0a2d9ebb9703480c6df3229343b56c87d822123fa235616ef5c95722",
+      "size": 789518
     },
     "uiLabels.js": {
       "sha256": "751f86cf9ac57d1e6a690d4c6f5d9f6367d3c0c4cef5f4ccfcd940a73cd903a1",
@@ -47,8 +47,8 @@
       "size": 37503
     },
     "vendor/battle-autoplay.js": {
-      "sha256": "d6a1285db04a8ebbc19ef387ff64368b3f442fe41f9e10f66e8a0440cc73e456",
-      "size": 335399
+      "sha256": "31fd102980f34d41d8a30007f32ebb1b06d6ca15abceb529823f75705e1d5e21",
+      "size": 409475
     },
     "vendor/battle-fatal-trace.js": {
       "sha256": "22eb845bc888261a7e255973a75d20120bd96527c1a25307d06a8d7d0fb9ead2",
@@ -79,8 +79,8 @@
       "size": 82016
     },
     "vendor/zonk-page.js": {
-      "sha256": "8d6ba4fd721c8a3b68ff2cd77eadf675b733122e0ebbc077a2c245a243a8cf59",
-      "size": 123065
+      "sha256": "a57bcf76c6f47724fe85d02781b5ef1e78d7ebc4df9adb8bd69e8da4f6b31ea0",
+      "size": 131582
     },
     "vendor/zonk-solver.js": {
       "sha256": "8fe2b785dcd0bacc91400f023799d6d9e0e7ec90aec2450946420a5485a4be58",
